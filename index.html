@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>quietguardian — Independent Security Research</title>
+<meta name="description" content="Responsible disclosure record: confirmed fixes and credits. No exploit details are published.">
+<style>
+  :root{color-scheme:dark;--bg:#0b0f14;--card:#121922;--line:#223041;--text:#e8eef5;--muted:#9fb0c1;--accent:#5eead4;--accent2:#93c5fd}
+  *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(900px 500px at 20% -10%,#12303a,transparent),var(--bg);color:var(--text);line-height:1.6}
+  main{max-width:920px;margin:0 auto;padding:56px 20px 72px}
+  .badge{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:4px 12px;color:var(--accent);font-size:.85rem;letter-spacing:.04em}
+  h1{font-size:clamp(2.2rem,6vw,3.6rem);line-height:1.05;margin:18px 0 10px}
+  .lead{color:var(--muted);font-size:1.12rem;max-width:720px}
+  h2{margin-top:44px;font-size:1.35rem} a{color:var(--accent2)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px;margin-top:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+  .card h3{margin:0 0 6px;font-size:1.05rem}.card p{margin:0;color:var(--muted);font-size:.95rem}
+  .status{display:inline-block;margin-bottom:10px;font-size:.78rem;font-weight:700;letter-spacing:.05em;text-transform:uppercase;color:#06281f;background:var(--accent);border-radius:999px;padding:2px 9px}
+  .status.pending{background:#fde68a;color:#3a2a00}.status.credit{background:var(--accent2);color:#0a1f3a}
+  table{width:100%;border-collapse:collapse;margin-top:14px;font-size:.95rem}
+  th,td{text-align:left;padding:11px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+  th{color:var(--muted);font-size:.8rem;text-transform:uppercase;letter-spacing:.06em}
+  .note{border-left:3px solid var(--accent);padding:10px 16px;color:var(--muted);background:rgba(94,234,212,.06);border-radius:0 12px 12px 0}
+  code{word-break:break-all;color:var(--accent)} footer{margin-top:52px;color:var(--muted);font-size:.9rem;border-top:1px solid var(--line);padding-top:20px}
+  @media(max-width:640px){table{font-size:.86rem}th:nth-child(3),td:nth-child(3){display:none}}
+</style>
+</head>
+<body>
+<main>
+  <span class="badge">RESPONSIBLE DISCLOSURE</span>
+  <h1>quietguardian</h1>
+  <p class="lead">Independent security research helping project owners and their users stay safe.
+  Findings are reported privately first. This page lists only vendor-confirmed fixes and credits —
+  <strong>no exploit details, payloads, or reproduction steps are published.</strong></p>
+
+  <h2>Confirmed fixes &amp; credits</h2>
+  <div class="grid">
+    <article class="card"><span class="status">Fix confirmed</span><h3>Utopay</h3>
+      <p>Account-recovery and withdrawal-safety hardening confirmed by the vendor (Dec 2026), including two-factor authentication and a withdrawal hold for new addresses.</p></article>
+    <article class="card"><span class="status">Fix confirmed</span><h3>RabbitPay</h3>
+      <p>Payment-processing reliability issue confirmed and fixed by the vendor (Dec 2026); further reports welcomed.</p></article>
+    <article class="card"><span class="status credit">Credit accepted</span><h3>monero-oxide</h3>
+      <p>Reporter credit accepted on a private GitHub security advisory (Dec 2026); maintainers opened a public follow-up issue on the underlying design.</p></article>
+    <article class="card"><span class="status credit">Credit offered</span><h3>Agoreum</h3>
+      <p>Payment-instruction validation finding confirmed by the vendor (Dec 2026); fix planned for a future SDK release, acknowledgement credit offered on their security page.</p></article>
+  </div>
+
+  <h2>Disclosure record</h2>
+  <table>
+    <thead><tr><th>Project</th><th>Status</th><th>Area (high level)</th><th>Date</th></tr></thead>
+    <tbody>
+      <tr><td>Utopay</td><td>Fix confirmed</td><td>Account recovery / withdrawal safety</td><td>Dec 2026</td></tr>
+      <tr><td>Agoreum</td><td>Confirmed · fix planned · credit offered</td><td>Payment instruction validation</td><td>Dec 2026</td></tr>
+      <tr><td>RabbitPay</td><td>Fix confirmed</td><td>Payment processing</td><td>Dec 2026</td></tr>
+      <tr><td>monero-oxide</td><td>Credit accepted · follow-up issue opened</td><td>Wallet fee validation</td><td>Dec 2026</td></tr>
+      <tr><td>XPayr</td><td>Fix confirmed · credit requested</td><td>Payment plugin hardening</td><td>Dec 2026</td></tr>
+      <tr><td>Bitrequest</td><td>Fix prepared · credit requested</td><td>Payment requests</td><td>Dec 2026</td></tr>
+      <tr><td>Oryonik</td><td>Vendor reported fixes live</td><td>Web application hardening</td><td>Dec 2026</td></tr>
+      <tr><td>JOKR</td><td>Vendor reported repairs live</td><td>Web application hardening</td><td>Dec 2026</td></tr>
+    </tbody>
+  </table>
+
+  <h2>How I work</h2>
+  <p class="note">Private report first, minimal proof on dummy/local data only, no access to other
+  users' data or funds, and public mention only after vendor confirmation. A thank-you is enough —
+  credit is valued as a public record of work that helped.</p>
+
+  <h2>Contact</h2>
+  <p>Security reports and corrections: <a href="mailto:anon808060@proton.me">anon808060@proton.me</a><br>
+  GitHub: <a href="https://github.com/anon808060">github.com/anon808060</a></p>
+
+  <h2>Support this work (optional)</h2>
+  <p>BTC <code>bc1qhax0ezpp0hj6q7wcx2xlrs0tqvg0lg5398ls73</code><br>
+  EVM <code>0x7d4a9Fa09fd24574c149fC894C70f6CA5CD1e3fa</code><br>
+  TRX <code>TVuVfXHmyxcBtErUQ3Yse2E3tJSodcRL8C</code><br>
+  SOL <code>G35b7AfCxtuQxDGdi5oYbL4MZEkNNA86gS3zodtPVRuc</code></p>
+
+  <footer>quietguardian · Entries are added only after vendor confirmation. Statuses reflect vendor replies at the dates shown.</footer>
+</main>
+</body>
+</html>
