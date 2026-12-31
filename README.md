@@ -1,6 +1,6 @@
-# quietguardian — portfolio draft (NOT published)
+# quietguardian portfolio — anon808060.github.io (published)
 
-Draft GitHub Pages site for the `anon808060` account. Awaiting parent/Nopie review before any publish.
+Published GitHub Pages site for the `anon808060` account — quietguardian portfolio.
 
 ## Contents
 - `index.html` — single-file static page, no external assets/CDN.
