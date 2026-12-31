@@ -99,7 +99,7 @@ footer{margin-top:clamp(72px,10vw,120px);border-top:1px solid var(--line);paddin
 .foot-brand i{font-style:italic;color:var(--brass-soft)}
 .foot-note{color:var(--ivory-52);font-size:.86rem;max-width:52ch}
 .support{margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
-.support .meta{margin-bottom:14px;display:block}
+.proof{font-family:var(--mono);font-size:.62rem;letter-spacing:.18em;text-transform:uppercase;color:var(--brass-soft);text-decoration:underline;text-decoration-color:rgba(176,141,87,.55);text-underline-offset:5px;margin-left:14px;white-space:nowrap;vertical-align:middle}.proof:hover{color:var(--ivory)}.proof.vendor{color:var(--ivory-52);text-decoration:none} .support .meta{margin-bottom:14px;display:block}
 .addrs{display:grid;grid-template-columns:repeat(2,1fr);gap:6px 48px}
 @media(max-width:760px){.addrs{grid-template-columns:1fr}}
 .addr{display:flex;align-items:center;gap:14px;padding:7px 0}
@@ -157,56 +157,56 @@ footer{margin-top:clamp(72px,10vw,120px);border-top:1px solid var(--line);paddin
     <div class="ledger">
       <article class="entry reveal">
         <span class="idx">001</span>
-        <div><h3>Utopay</h3><span class="area">Account recovery / withdrawal safety</span></div>
+        <div><h3>Utopay <span class="proof vendor">Vendor-confirmed · no public link</span></h3><span class="area">Account recovery / withdrawal safety</span></div>
         <p>Account-recovery and withdrawal-safety hardening confirmed by the vendor, including two-factor authentication and a withdrawal hold for new addresses.</p>
         <div class="side"><span class="status">Fix confirmed</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">002</span>
-        <div><h3>RabbitPay</h3><span class="area">Payment processing</span></div>
+        <div><h3>RabbitPay <a class="proof" href="https://github.com/Rabbit-Company/RabbitPay-Server/commit/c837f75f5e23e376665f5ebf9e3036553d169d28" target="_blank" rel="noopener">Public proof ↗</a></h3><span class="area">Payment processing</span></div>
         <p>Payment-processing reliability issue confirmed and fixed by the vendor; further reports welcomed.</p>
         <div class="side"><span class="status">Fix confirmed</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">003</span>
-        <div><h3>monero-oxide</h3><span class="area">Wallet fee validation</span></div>
+        <div><h3>monero-oxide <a class="proof" href="https://github.com/monero-oxide/monero-oxide/issues/180" target="_blank" rel="noopener">Public proof ↗</a></h3><span class="area">Wallet fee validation</span></div>
         <p>Reporter credit accepted on a private GitHub security advisory; maintainers opened a public follow-up issue on the underlying design.</p>
         <div class="side"><span class="status">Credit accepted · follow-up opened</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">004</span>
-        <div><h3>Agoreum</h3><span class="area">Payment instruction validation</span></div>
+        <div><h3>Agoreum <a class="proof" href="https://agoreum.xyz/security" target="_blank" rel="noopener">Security page ↗</a></h3><span class="area">Payment instruction validation</span></div>
         <p>Finding confirmed by the vendor; fix planned for a future SDK release, acknowledgement credit offered on their security page.</p>
         <div class="side"><span class="status">Confirmed · fix planned · credit offered</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">005</span>
-        <div><h3>XPayr</h3><span class="area">Payment plugin hardening</span></div>
+        <div><h3>XPayr <span class="proof vendor">Vendor-confirmed · no public link</span></h3><span class="area">Payment plugin hardening</span></div>
         <p>Payment plugin hardening confirmed fixed by the vendor.</p>
         <div class="side"><span class="status">Fix confirmed · credit requested</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">006</span>
-        <div><h3>Bitrequest</h3><span class="area">Payment requests</span></div>
+        <div><h3>Bitrequest <a class="proof" href="https://bitrequest.io/" target="_blank" rel="noopener">Official site ↗</a></h3><span class="area">Payment requests</span></div>
         <p>Fix prepared by the vendor following a private report.</p>
         <div class="side"><span class="status">Fix prepared · credit requested</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">007</span>
-        <div><h3>Oryonik</h3><span class="area">Web application hardening</span></div>
+        <div><h3>Oryonik <span class="proof vendor">Vendor-confirmed · no public link</span></h3><span class="area">Web application hardening</span></div>
         <p>Vendor reported fixes live following a private report.</p>
         <div class="side"><span class="status">Vendor reported fixes live</span><span class="date">Dec 2026</span></div>
       </article>
 
       <article class="entry reveal">
         <span class="idx">008</span>
-        <div><h3>JOKR</h3><span class="area">Web application hardening</span></div>
+        <div><h3>JOKR <span class="proof vendor">Vendor-confirmed · no public link</span></h3><span class="area">Web application hardening</span></div>
         <p>Vendor reported repairs live following a private report.</p>
         <div class="side"><span class="status">Vendor reported repairs live</span><span class="date">Dec 2026</span></div>
       </article>
@@ -261,7 +261,7 @@ footer{margin-top:clamp(72px,10vw,120px);border-top:1px solid var(--line);paddin
       <span class="meta">Support this work — optional, never expected</span>
       <div class="addrs">
         <div class="addr"><span class="sym">BTC</span><code>bc1qhax0ezpp0hj6q7wcx2xlrs0tqvg0lg5398ls73</code><button class="copy" type="button" data-copy="bc1qhax0ezpp0hj6q7wcx2xlrs0tqvg0lg5398ls73">Copy</button></div>
-        <div class="addr"><span class="sym">EVM</span><code>0x7d4a9Fa09fd24574c149fC894C70f6CA5CD1e3fa</code><button class="copy" type="button" data-copy="0x7d4a9Fa09fd24574c149fC894C70f6CA5CD1e3fa">Copy</button></div>
+        <div class="addr"><span class="sym">EVM (ETH/BNB/Polygon/Base/Arbitrum)</span><code>0x7d4a9Fa09fd24574c149fC894C70f6CA5CD1e3fa</code><button class="copy" type="button" data-copy="0x7d4a9Fa09fd24574c149fC894C70f6CA5CD1e3fa">Copy</button></div>
         <div class="addr"><span class="sym">TRX</span><code>TVuVfXHmyxcBtErUQ3Yse2E3tJSodcRL8C</code><button class="copy" type="button" data-copy="TVuVfXHmyxcBtErUQ3Yse2E3tJSodcRL8C">Copy</button></div>
         <div class="addr"><span class="sym">SOL</span><code>G35b7AfCxtuQxDGdi5oYbL4MZEkNNA86gS3zodtPVRuc</code><button class="copy" type="button" data-copy="G35b7AfCxtuQxDGdi5oYbL4MZEkNNA86gS3zodtPVRuc">Copy</button></div>
       </div>
